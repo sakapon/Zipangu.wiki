@@ -1,3 +1,5 @@
+`Microsoft.VisualBasic.Strings.StrConv(value, VbStrConv.Wide)` で変換される文字 (半角カタカナの濁音・半濁音は除く)
+
 ```
 00032-0020:   > 　
 00033-0021: ! > ！
