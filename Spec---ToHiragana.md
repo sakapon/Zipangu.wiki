@@ -1,12 +1,17 @@
-## VB
+仕様の注意点
+
+## VisualBasic.Strings
+`Microsoft.VisualBasic.Strings.StrConv(value, VbStrConv.Wide | VbStrConv.Hiragana)` で変換される文字 (半角カタカナの濁音・半濁音は除く)。  
 ただし、次の範囲に限定する。
 - 0020 - 007F
 - 3040 - 30FF
 - FF60 - FF9F
 
 ### 0020 - 007F
-- `\` は変換されない
+- `005C: \` は変換されない
 
 ### 3040 - 30FF
+- `3094: ゔ > ヴ`
+- `30F4: ヴ` は変換されない
 
 ### FF60 - FF9F
