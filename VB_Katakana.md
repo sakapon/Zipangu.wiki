@@ -1,3 +1,5 @@
+`Microsoft.VisualBasic.Strings.StrConv(value, VbStrConv.Katakana)` で変換される文字
+
 ```
 00161-00A1: ¡ > !
 00162-00A2: ¢ > ￠
