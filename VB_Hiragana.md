@@ -1,3 +1,5 @@
+`Microsoft.VisualBasic.Strings.StrConv(value, VbStrConv.Hiragana)` で変換される文字
+
 ```
 00161-00A1: ¡ > !
 00162-00A2: ¢ > ￠
