@@ -14,6 +14,7 @@
 | FF3C `＼` | `\` | `＼` |
 
 ### HiraganaToKatakana
+なし。
 
 ### KatakanaToHiragana
 | 入力 | Zipangu | VisualBasic.Strings |
@@ -29,6 +30,7 @@
 | `ｳﾞ` | `ゔ` | `ヴ` |
 
 ### HalfKatakanaToKatakana
+なし。
 
 ### References
 - [VisualBasic.Strings Test](https://github.com/sakapon/Zipangu/tree/master/docs/VBStringsTest)
