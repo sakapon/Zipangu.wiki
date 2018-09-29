@@ -4,3 +4,8 @@
 | 入力 | Zipangu | VisualBasic.Strings |
 -|-|-
 | 005C `\` | `＼` | `\` |
+
+### AsciiToNarrow
+| 入力 | Zipangu | VisualBasic.Strings |
+-|-|-
+| FF3C `＼` | `\` | `＼` |
