@@ -1,10 +1,9 @@
 仕様
 
 ### ASCII 文字
+ASCII 文字の半角・全角を相互に変換します。
 - AsciiToWide
 - AsciiToNarrow
-
-ASCII 文字の半角・全角を相互に変換します。
 
 ASCII 文字
 ```
@@ -14,6 +13,12 @@ a
 全角 ASCII 文字
 ```
 a
+```
+
+例
+```c#
+// 
+var result = "B'z".AsciiToWide();
 ```
 
 ### かな (全角)
