@@ -17,7 +17,7 @@ a
 
 例
 ```c#
-// 
+// Ｂ’ｚ
 var result = "B'z".AsciiToWide();
 ```
 
