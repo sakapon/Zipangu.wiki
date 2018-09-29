@@ -15,3 +15,19 @@ a
 ```
 a
 ```
+
+## かな (全角)
+- HiraganaToKatakana
+- KatakanaToHiragana
+
+ひらがな・カタカナを変換します。
+
+ひらがな
+```
+a
+```
+
+カタカナ
+```
+a
+```
