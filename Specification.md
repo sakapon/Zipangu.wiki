@@ -22,10 +22,9 @@ var result = "B'z".AsciiToWide();
 ```
 
 ### かな (全角)
+ひらがな・カタカナを相互に変換します。
 - HiraganaToKatakana
 - KatakanaToHiragana
-
-ひらがな・カタカナを相互に変換します。
 
 ひらがな
 ```
@@ -37,11 +36,16 @@ a
 a
 ```
 
+例
+```c#
+// ももいろくろーばーZ
+var result = "ももいろクローバーZ".KatakanaToHiragana();
+```
+
 ### 半角カタカナ
+半角カタカナをひらがな・カタカナに変換します。
 - HalfKatakanaToHiragana
 - HalfKatakanaToKatakana
-
-半角カタカナをひらがな・カタカナに変換します。
 
 半角カタカナ
 ```
@@ -51,3 +55,9 @@ a
 また、半角カタカナの濁音・半濁音 2 文字が、ひらがな・カタカナ 1 文字に変換されます。
 - 濁点が付く文字: `ｳｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾄﾊﾋﾌﾍﾎ`
 - 半濁点が付く文字: `ﾊﾋﾌﾍﾎ`
+
+例
+```c#
+// ももいろクローバーZ
+var result = "ももいろｸﾛｰﾊﾞｰZ".HalfKatakanaToKatakana();
+```
