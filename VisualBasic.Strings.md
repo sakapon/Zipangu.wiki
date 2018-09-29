@@ -1,4 +1,4 @@
-仕様および VisualBasic.Strings との互換性
+VisualBasic.Strings との互換性
 
 このライブラリは、.NET Framework の Microsoft.VisualBasic.dll の [Strings.StrConv メソッド](https://docs.microsoft.com/dotnet/api/microsoft.visualbasic.strings.strconv)との互換性はありません。
 とはいえ、ほぼ同じであり、それらの差異を以下に示します。
@@ -14,7 +14,7 @@
 | FF3C `＼` | `\` | `＼` |
 
 ### HiraganaToKatakana
-なし。
+差異なし
 
 ### KatakanaToHiragana
 | 入力 | Zipangu | VisualBasic.Strings |
@@ -30,7 +30,7 @@
 | `ｳﾞ` | `ゔ` | `ヴ` |
 
 ### HalfKatakanaToKatakana
-なし。
+差異なし
 
 ### References
 - [VisualBasic.Strings Test](https://github.com/sakapon/Zipangu/tree/master/docs/VBStringsTest)
