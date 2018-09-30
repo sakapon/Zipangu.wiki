@@ -20,15 +20,9 @@ var result = "B'z".AsciiToWide();
 - HiraganaToKatakana
 - KatakanaToHiragana
 
-ひらがな
-```
-a
-```
-
-カタカナ
-```
-a
-```
+文字の種類
+- ひらがな: `ぁ` ～ `ん` および `ゔゝゞ`
+- カタカナ: `ァ` ～ `ン` および `ヴヽヾ`
 
 例
 ```c#
