@@ -5,15 +5,9 @@ ASCII 文字の半角・全角を相互に変換します。
 - AsciiToWide
 - AsciiToNarrow
 
-ASCII 文字
-```
-a
-```
-
-全角 ASCII 文字
-```
-a
-```
+文字の種類
+- ASCII 文字: 0020-007E
+- 全角 ASCII 文字: 3000 (全角スペース) および FF01-FF5E
 
 例
 ```c#
